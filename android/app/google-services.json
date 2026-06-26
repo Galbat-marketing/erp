@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "24189873810",
+    "project_id": "erpismel",
+    "storage_bucket": "erpismel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24189873810:android:2636844dd01357f75d804b",
+        "android_client_info": {
+          "package_name": "com.galbat.newerp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkAWfXmmUylTtdHAPv33OqIW-G6hoVJZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
